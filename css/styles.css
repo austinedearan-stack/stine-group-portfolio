@@ -1110,3 +1110,66 @@ p {
     text-align: left;
   }
 }
+
+@media (min-width: 56.0625rem) {
+  .hero-home h1 span:first-child {
+    font-size: clamp(5rem, 10.5vw, 9.5rem);
+  }
+
+  .hero-home h1 span:nth-child(n + 2) {
+    font-size: clamp(1.4rem, 2.7vw, 2.4rem);
+  }
+
+  .hero-members h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  .hero-profile h1 {
+    font-size: clamp(2.5rem, 5.6vw, 5rem);
+  }
+
+  .hero-profile .portrait {
+    margin-top: calc(-1 * clamp(1.5rem, 4vw, 3.75rem));
+  }
+
+  .hero-side p {
+    font-size: clamp(1.05rem, 1.35vw, 1.2rem);
+  }
+
+  .marquee p {
+    font-size: clamp(1.25rem, 2.2vw, 1.9rem);
+  }
+
+  .section h2 {
+    font-size: clamp(1.75rem, 3.8vw, 3.4rem);
+  }
+
+  .statement {
+    font-size: clamp(1.25rem, 1.8vw, 1.6rem);
+  }
+
+  .index-list h3 {
+    font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+  }
+
+  .member::before {
+    font-size: clamp(3rem, 7vw, 5.5rem);
+  }
+
+  .member h2 {
+    font-size: clamp(1.75rem, 3.8vw, 3.25rem);
+  }
+
+  .project h3 {
+    font-size: clamp(1.6rem, 2.9vw, 2.6rem);
+  }
+
+  .skills ul {
+    font-size: clamp(1.3rem, 2.4vw, 1.9rem);
+  }
+
+  .big-link,
+  .big-link:hover {
+    font-size: clamp(1.5rem, 3.4vw, 2.9rem);
+  }
+}
