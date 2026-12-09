@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stine-group-portfolio.austinedearan.workers.dev/sitemap.xml
