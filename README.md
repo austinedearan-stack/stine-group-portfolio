@@ -1,6 +1,6 @@
 # Stine Group Portfolio
 
-Group portfolio website for Stine, a group of IT students at Multimedia University of Kenya. Built with HTML5 only: no CSS and no JavaScript.
+Group portfolio website for Stine, a group of IT students at Multimedia University of Kenya. Built with HTML5 and one small stylesheet for the dark theme. No JavaScript.
 
 Live site: https://stine-group-portfolio.austinedearan.workers.dev
 
@@ -13,6 +13,7 @@ Live site: https://stine-group-portfolio.austinedearan.workers.dev
 - `skills.html`: skills and competencies
 - `projects.html`: projects and achievements
 - `contact.html`: contact details
+- `css/style.css`: dark theme and animations
 - `images/`: logo, member photos and project images
 - `sitemap.xml`, `robots.txt`: for search engines
 

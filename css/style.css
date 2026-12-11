@@ -1,0 +1,70 @@
+/* Dark theme */
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px;
+  background: #14161a;
+  color: #e6e6e6;
+  font-family: Verdana, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+a {
+  color: #7cc4ff;
+  transition: color 0.2s;
+}
+
+a:visited {
+  color: #c3a6ff;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #2f353d;
+}
+
+/* Images never get wider than the screen */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Animations: the page fades in, pictures grow a little on hover */
+main {
+  animation: fade-in 0.5s ease-out;
+}
+
+main img {
+  transition: transform 0.2s;
+}
+
+main img:hover {
+  transform: scale(1.02);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* No animation for people who turn motion off on their device */
+@media (prefers-reduced-motion: reduce) {
+  main {
+    animation: none;
+  }
+
+  a, main img {
+    transition: none;
+  }
+}
