@@ -4,9 +4,21 @@
     <loc>https://stine-group-portfolio.austinedearan.workers.dev/</loc>
   </url>
   <url>
+    <loc>https://stine-group-portfolio.austinedearan.workers.dev/about</loc>
+  </url>
+  <url>
     <loc>https://stine-group-portfolio.austinedearan.workers.dev/members</loc>
   </url>
   <url>
     <loc>https://stine-group-portfolio.austinedearan.workers.dev/members/austine-odhiambo</loc>
+  </url>
+  <url>
+    <loc>https://stine-group-portfolio.austinedearan.workers.dev/skills</loc>
+  </url>
+  <url>
+    <loc>https://stine-group-portfolio.austinedearan.workers.dev/projects</loc>
+  </url>
+  <url>
+    <loc>https://stine-group-portfolio.austinedearan.workers.dev/contact</loc>
   </url>
 </urlset>
