@@ -3,54 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Group Members | Stine IT Students Group Portfolio</title>
-  <meta name="description" content="Meet the members of Stine, a group of IT students at Multimedia University of Kenya: photos, short biographies, academic interests and specializations.">
+  <title>Group Members | The IT Collective Group Portfolio</title>
+  <meta name="description" content="Meet the members of The IT Collective, a group of IT students at Multimedia University of Kenya: photos, short biographies, academic interests and specializations.">
+  <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://stine-group-portfolio.austinedearan.workers.dev/members">
-  <link rel="icon" href="images/stine-group-logo.svg" type="image/svg+xml">
+  <link rel="icon" href="images/it-collective-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <p>
-      <a href="index.html"><img src="images/stine-group-logo.svg" alt="Stine group logo" width="40" height="40"></a>
-      <strong>Stine Group Portfolio</strong>
-    </p>
+    <a class="brand" href="index.html">
+      <img src="images/it-collective-logo.svg" alt="The IT Collective logo" width="32" height="32">
+      <span>IT<span class="gradient">Collective.</span></span>
+    </a>
     <nav aria-label="Main">
-      <a href="index.html">Home</a> |
-      <a href="about.html">About Us</a> |
-      <a href="members.html" aria-current="page"><strong>Members</strong></a> |
-      <a href="skills.html">Skills</a> |
-      <a href="projects.html">Projects</a> |
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="members.html" aria-current="page">Members</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <hr>
   </header>
 
   <main id="main">
     <h1>Group Members</h1>
-    <p>Each member has a short profile here and a page of their own.</p>
+    <p class="lead">The IT Collective has four members, all IT students at Multimedia University of Kenya. Each member has a short profile here.</p>
 
-    <!-- To add a member, copy this article and change the details. -->
-    <article>
-      <h2>Austine Odhiambo</h2>
-      <p><img src="images/austine-odhiambo.jpg" alt="Portrait of Austine Odhiambo, IT student at Multimedia University of Kenya" width="200" height="200"></p>
-      <p>Austine is a second-year BSc Information Technology student at Multimedia University of Kenya. Austine is most interested in how devices connect and communicate, and builds software around that alongside web development projects.</p>
-      <dl>
-        <dt>Programme</dt>
-        <dd>BSc Information Technology</dd>
-        <dt>Area of specialization</dt>
-        <dd>Networking and hardware design</dd>
-        <dt>Academic interests</dt>
-        <dd>Computer networking</dd>
-        <dd>Hardware design</dd>
-      </dl>
-      <p><a href="members/austine-odhiambo.html">View Austine's portfolio</a></p>
-    </article>
+    <!-- To add a member, copy one article and change the details. -->
+    <div class="cards">
+      <article class="card">
+        <div class="who">
+          <img class="avatar" src="images/austine-odhiambo.jpg" alt="Portrait of Austine Odhiambo, IT student at Multimedia University of Kenya" width="72" height="72">
+          <h2>Austine Odhiambo</h2>
+          <p>BSc Information Technology</p>
+        </div>
+        <p>Austine is a second-year IT student who is most interested in how devices connect and communicate, and builds software around that alongside web development projects.</p>
+        <dl>
+          <div>
+            <dt>Area of specialization</dt>
+            <dd>Networking and hardware design</dd>
+          </div>
+          <div>
+            <dt>Academic interests</dt>
+            <dd>Computer networking, hardware design</dd>
+          </div>
+        </dl>
+        <p class="more"><a class="go" href="members/austine-odhiambo.html">View Austine's portfolio</a></p>
+      </article>
+
+      <article class="card">
+        <div class="who">
+          <img class="avatar" src="images/sylvia-kinyua.jpg" alt="Portrait of Sylvia Kinyua, IT student at Multimedia University of Kenya" width="72" height="72">
+          <h2>Sylvia Kinyua</h2>
+          <p>BSc Information Technology</p>
+        </div>
+        <p>Sylvia is an IT student interested in learning about technology, developing practical skills and working with others on new ideas.</p>
+      </article>
+
+      <article class="card">
+        <div class="who">
+          <span class="avatar" role="img" aria-label="Initials of Ann Mwongeli">AM</span>
+          <h2>Ann Mwongeli</h2>
+          <p>BSc Information Technology</p>
+        </div>
+        <p>Ann is building her understanding of information technology while developing confidence in collaboration and problem-solving.</p>
+      </article>
+
+      <article class="card">
+        <div class="who">
+          <span class="avatar" role="img" aria-label="Initials of John Othiambo">JO</span>
+          <h2>John Othiambo</h2>
+          <p>BSc Information Technology</p>
+        </div>
+        <p>John is interested in learning, sharing ideas and understanding how technology can address real-world needs.</p>
+      </article>
+    </div>
   </main>
 
   <footer>
-    <hr>
-    <p>&copy; 2026 Stine, IT students at Multimedia University of Kenya.</p>
+    <p>&copy; 2026 The IT Collective, IT students at Multimedia University of Kenya.</p>
     <p><a href="#top">Back to top</a></p>
   </footer>
 </body>

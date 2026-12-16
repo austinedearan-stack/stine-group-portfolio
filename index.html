@@ -3,66 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stine | IT Students Group Portfolio | Multimedia University of Kenya</title>
-  <meta name="description" content="Stine is a group of IT students at Multimedia University of Kenya. See our members, technical skills, projects and contact details.">
+  <title>The IT Collective | IT Students Group Portfolio | Multimedia University of Kenya</title>
+  <meta name="description" content="The IT Collective is a group of IT students at Multimedia University of Kenya. See our members, technical skills, projects and contact details.">
+  <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://stine-group-portfolio.austinedearan.workers.dev/">
-  <link rel="icon" href="images/stine-group-logo.svg" type="image/svg+xml">
+  <link rel="icon" href="images/it-collective-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <p>
-      <a href="index.html"><img src="images/stine-group-logo.svg" alt="Stine group logo" width="40" height="40"></a>
-      <strong>Stine Group Portfolio</strong>
-    </p>
+    <a class="brand" href="index.html">
+      <img src="images/it-collective-logo.svg" alt="The IT Collective logo" width="32" height="32">
+      <span>IT<span class="gradient">Collective.</span></span>
+    </a>
     <nav aria-label="Main">
-      <a href="index.html" aria-current="page"><strong>Home</strong></a> |
-      <a href="about.html">About Us</a> |
-      <a href="members.html">Members</a> |
-      <a href="skills.html">Skills</a> |
-      <a href="projects.html">Projects</a> |
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="members.html">Members</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <hr>
   </header>
 
   <main id="main">
-    <h1>Stine IT Students Group Portfolio</h1>
-    <p>We are Stine, a group of IT students at Multimedia University of Kenya. We study networking, programming, web development and databases, and we build projects with what we learn.</p>
+    <p class="eyebrow">Multimedia University of Kenya</p>
+    <h1 class="hero">We are <span class="gradient">The IT Collective</span></h1>
+    <p class="lead">Four Information Technology students brought together by curiosity, creativity and a shared interest in technology. We are learning, building and exploring ideas that can make a difference.</p>
+    <p class="actions">
+      <a class="button" href="members.html">Meet Our Team</a>
+      <a class="button quiet" href="projects.html">Explore Projects</a>
+    </p>
 
     <section>
       <h2>Welcome</h2>
-      <p>Welcome to our group portfolio. It shows who we are, the technical skills we are building and the projects we have completed, so that lecturers, classmates and employers can see our work in one place.</p>
+      <p>Welcome to our group portfolio. It shows who we are, the technical skills we are building and our projects.</p>
     </section>
 
     <section>
       <h2>What You Will Find</h2>
-      <ul>
-        <li><a href="about.html">About Us</a>: who we are, what we study and what we are working towards.</li>
-        <li><a href="members.html">Group Members</a>: a photo, a short biography and the academic interests of each member.</li>
-        <li><a href="skills.html">Skills and Competencies</a>: our programming skills, web development, databases, networking and other IT skills.</li>
-        <li><a href="projects.html">Projects and Achievements</a>: what we have built, why we built it and the technologies we used.</li>
-        <li><a href="contact.html">Contact</a>: our email address, phone number and GitHub profile.</li>
+      <ul class="index">
+        <li><a href="about.html">About Us</a> <span>Who we are, what we study and what we are working towards.</span></li>
+        <li>
+          <a href="members.html">Group Members</a>
+          <div>
+            Meet our members.
+            <ul class="team">
+              <li><a href="members.html"><img class="avatar" src="images/austine-odhiambo.jpg" alt="" width="36" height="36"> Austine Odhiambo</a></li>
+              <li><a href="members.html"><img class="avatar" src="images/sylvia-kinyua.jpg" alt="" width="36" height="36"> Sylvia Kinyua</a></li>
+              <li><a href="members.html"><span class="avatar" aria-hidden="true">AM</span> Ann Mwongeli</a></li>
+              <li><a href="members.html"><span class="avatar" aria-hidden="true">JO</span> John Othiambo</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="skills.html">Skills and Competencies</a> <span>Our programming skills, web development, databases, networking and other IT skills.</span></li>
+        <li><a href="projects.html">Projects and Achievements</a> <span>What we have built, why we built it and the technologies we used.</span></li>
+        <li><a href="contact.html">Contact</a> <span>Our email address, phone number and GitHub profile.</span></li>
       </ul>
     </section>
 
     <section>
       <h2>Recent Work</h2>
-      <p>
-        <a href="projects.html#stine-jeans">
-          <picture>
-            <source media="(min-width: 700px)" srcset="images/stine-jeans-shop.jpg" width="640" height="400">
-            <img src="images/stine-jeans-shop-small.jpg" alt="Home page of the Stine Jeans online shop, showing photos of jeans and prices in Kenyan shillings" width="288" height="180">
-          </picture>
-        </a>
-      </p>
-      <p><a href="projects.html#stine-jeans">Stine Jeans</a> is one of our web development projects: an online jeans shop with M-Pesa checkout. <a href="projects.html">See all our projects</a>.</p>
+      <ul class="index">
+        <li><a href="projects.html#stinepods">StinePods</a> <span>Makes Bluetooth headphones follow your audio between an Android phone and a Windows PC.</span></li>
+        <li><a href="projects.html#stine-jeans">Stine Jeans</a> <span>An online jeans shop with M-Pesa checkout.</span></li>
+      </ul>
+      <p><a class="go" href="projects.html">See all our projects</a></p>
     </section>
   </main>
 
   <footer>
-    <hr>
-    <p>&copy; 2026 Stine, IT students at Multimedia University of Kenya.</p>
+    <p>&copy; 2026 The IT Collective, IT students at Multimedia University of Kenya.</p>
     <p><a href="#top">Back to top</a></p>
   </footer>
 </body>
