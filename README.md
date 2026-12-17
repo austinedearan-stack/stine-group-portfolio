@@ -9,7 +9,7 @@ Live site: https://stine-group-portfolio.austinedearan.workers.dev
 - `index.html`: home page
 - `about.html`: about the group
 - `members.html`: group members
-- `members/`: one page per member
+- `members/`: member portfolio pages
 - `skills.html`: skills and competencies
 - `projects.html`: projects and achievements
 - `contact.html`: contact details

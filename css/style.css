@@ -543,6 +543,16 @@ dd {
   translate: 0 -3px;
 }
 
+/* A card opened from a link on the home page is outlined in blue */
+.card:target {
+  border-color: rgba(77, 163, 255, 0.55);
+}
+
+/* Leave room for the header when a link jumps to a part of a page */
+main [id] {
+  scroll-margin-top: 84px;
+}
+
 /* Top of the card: photo, name and programme */
 .who {
   display: grid;
@@ -603,6 +613,17 @@ span.avatar {
 
 .card dd {
   color: var(--heading);
+  overflow-wrap: anywhere;
+}
+
+/* Email and phone links in a card look like the text around them until hovered */
+.card dd a {
+  color: inherit;
+  text-decoration-color: var(--line-strong);
+}
+
+.card dd a:hover {
+  color: var(--accent);
 }
 
 .card > :last-child {
@@ -612,6 +633,11 @@ span.avatar {
 /* The link at the bottom of a card stays at the bottom when cards differ in height */
 .card > .more {
   margin-top: auto;
+}
+
+/* A phone number stays on one line */
+a[href^="tel:"] {
+  white-space: nowrap;
 }
 
 /* ---------- Member page ---------- */
