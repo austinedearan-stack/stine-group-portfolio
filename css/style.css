@@ -62,6 +62,24 @@ body {
   color: transparent;
 }
 
+/* Link for keyboard users: hidden until the Tab key reaches it */
+.skip {
+  position: absolute;
+  top: -60px;
+  left: 12px;
+  z-index: 20;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #000000;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip:focus {
+  top: 12px;
+}
+
 /* ---------- Header and navigation ---------- */
 
 body > header {
@@ -656,12 +674,17 @@ a[href^="tel:"] {
   margin-bottom: 24px;
 }
 
-.profile img {
+.profile img,
+.profile .avatar {
   width: 96px;
   height: 96px;
   border: 1px solid var(--line-strong);
   border-radius: 50%;
   object-fit: cover;
+}
+
+.profile .avatar {
+  font-size: 1.7rem;
 }
 
 .profile div {
@@ -716,6 +739,15 @@ footer p {
 
 footer a {
   color: inherit;
+}
+
+/* ---------- Small phones: under 360px ---------- */
+
+/* Smaller link text so the six links still fit on one row */
+@media (max-width: 359px) {
+  body > header nav a {
+    font-size: 0.78rem;
+  }
 }
 
 /* ---------- Tablets and wider: 620px and up ---------- */
@@ -786,7 +818,8 @@ footer a {
     text-align: right;
   }
 
-  .profile img {
+  .profile img,
+  .profile .avatar {
     width: 112px;
     height: 112px;
   }
