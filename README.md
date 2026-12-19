@@ -1,6 +1,6 @@
 # The IT Collective Group Portfolio
 
-Group portfolio website for The IT Collective, a group of IT students at Multimedia University of Kenya. Built with HTML5 and one small stylesheet for the dark theme. No JavaScript.
+Group portfolio website for The IT Collective, a group of IT students at Multimedia University of Kenya. Built with HTML5 and CSS. No JavaScript.
 
 Live site: https://stine-group-portfolio.austinedearan.workers.dev
 
@@ -14,6 +14,7 @@ Live site: https://stine-group-portfolio.austinedearan.workers.dev
 - `projects.html`: projects and achievements
 - `contact.html`: contact details
 - `css/style.css`: black theme, phone layout and animations
+- `css/john-mark-odhiambo.css`: layout of John's portfolio page
 - `images/`: logo, member photos and project images
 - `fonts/`: Space Grotesk, the heading font (SIL Open Font License)
 - `sitemap.xml`, `robots.txt`: for search engines
